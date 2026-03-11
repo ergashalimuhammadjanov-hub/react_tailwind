@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+@import "tailwindcss";
+
+/* nav {
+  background-image: url(/imgs/Hero.png);
+  height: 100vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+} */
+
+.container {
+  margin: auto;
+  max-width: 1200px;
+}
+
+ul {
+  list-style: disc;
+}
+
+.body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+/* img {
+  filter: grayscale(100%);
+} */
+
+a{
+  text-decoration: none;
+}
